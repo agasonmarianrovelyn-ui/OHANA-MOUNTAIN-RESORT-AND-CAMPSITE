@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ohana Mountain Resort | Boljoon, Cebu</title>
+
+<meta name="description" content="Selling products and services at scenic mountain resort.">
+<meta name="keywords" content="Mountain Resort, Boljoon Cebu, nature, campsite, scenic views, Getaway, Relaxation, Outdoor adventure, Local travel, Rustic">
+
+<style>
+    body {
+        background-image: url("dinako.jpg");
+        background-size: cover;
+        background-attachment: fixed;
+        margin: 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    /* GLASS CONTAINER */
+    .container {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(6px);
+        margin: 20px;
+        border-radius: 20px;
+        animation: fadeIn 1.5s ease-in;
+    }
+
+    /* TITLE ANIMATION */
+    h1 {
+        text-align: center;
+        color: deeppink;
+        font-size: 60px;
+        padding: 30px 10px;
+        animation: slideDown 1.2s ease;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+        font-size: 36px;
+    }
+
+    p {
+        font-size: 20px;
+        line-height: 1.7;
+        padding: 0 40px;
+        text-align: center;
+    }
+
+    /* NAVIGATION */
+   .nav {
+    display: flex;
+    justify-content: center;   /* center the links */
+    align-items: center;
+    gap: 30px;                 /* space between links */
+    padding: 15px 0;
+    flex-wrap: nowrap;         /* prevents going to next line */
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: 16px;           /* smaller size */
+    color: #333;
+    font-weight: 600;
+    transition: 0.3s;
+    white-space: nowrap;       /* keeps text in one line */
+}
+
+.nav a:hover {
+    color: deeppink;
+    letter-spacing: 1px;
+}
+
+
+.nav a:hover {
+    color: deeppink;
+    letter-spacing: 1px;  /* subtle effect */
+}
+
+
+    /* SECTION CARD */
+    .section {
+        margin: 40px auto;
+        width: 90%;
+        background: white;
+        border-radius: 20px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        animation: slideUp 1.2s ease;
+        transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .section:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    video {
+        display: block;
+        margin: 20px auto;
+        width: 70%;
+        max-width: 600px;
+        border-radius: 15px;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+        from { transform: translateY(-50px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes slideUp {
+        from { transform: translateY(50px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Welcome to Ohana Mountain Resort</h1>
+
+<div class="nav">
+    <font size= 10>
+    <a href="index.html">HOME</a>
+    <a href="events.html">EVENTS</a>
+    <a href="contact.html">CONTACT US</a>
+    <a href="services.html">SERVICES</a>
+    </font>
+</div>
+
+<div class="section">
+    <h2>History</h2>
+    <p>
+        Ohana Mountain Resort began as a simple dream of a peaceful rest house after 30 years of city work.
+        What started as a retirement plan soon revealed its true potential.
+    </p>
+    <p>
+        With breathtaking mountain and ocean views, the place was transformed from a private rest house
+        into a welcoming mountain resort open to the public.
+    </p>
+</div>
+
+<div class="section">
+    <h2>The Founder</h2>
+    <p>
+        Ferdinand Nicanor, a civil and geodetic engineer, envisioned the resort after seeing the beauty
+        and natural contour of the land.
+    </p>
+    <p>
+        His passion for the place led to the creation of a destination people would truly love.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Success</h2>
+    <p>
+        Ohana Mountain Resort grew through positive guest experiences and repeat visitors.
+        Word of mouth played a major role in its success.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Challenges</h2>
+    <p>
+        Limited accommodations and the decision not to take loans made expansion slow.
+        However, this allowed peaceful and stress-free development.
+    </p>
+</div>
+
+<div class="section">
+    <h2>10 Years From Now</h2>
+    <p>
+        Future plans include zip lines and exclusive villa rooms for couples and families,
+        helping promote Boljoon as a tourist destination.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Message of the Owner</h2>
+    <video src="movie.mp4" controls loop></video>
+</div>
+
+<div class="section">
+    <h2>Government Support</h2>
+    <p>
+        Currently, the resort is funded entirely through personal investments without government assistance.
+    </p>
+</div>
+
+</div>
+
+</body>
+</html>

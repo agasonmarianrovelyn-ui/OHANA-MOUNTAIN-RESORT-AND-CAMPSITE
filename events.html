@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<title>Ohana Mountain Resort | Granada, Boljoon, Cebu</title>
+
+<meta name="description" content="Selling products and services at scenic mountain resort.">
+<meta name="keywords" content="Mountain resort, Campsite, Nature, Outdoor adventure, Relaxation, Scenic views, Rustic, Eco-friendly vibe, Local travel, Getaway">
+<style>
+    body {
+        background-image: url("dinako.jpg");
+        background-size: cover;
+        background-attachment: fixed;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+        background: rgba(255, 255, 255, 0.85);
+        margin: 20px;
+        border-radius: 20px;
+        padding-bottom: 30px;
+        animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+        text-align: center;
+        color: darkblue;
+        font-size: 55px;
+        padding: 30px 10px;
+        animation: slideDown 1s ease;
+    }
+
+    h2 {
+        text-align: center;
+        color: purple;
+        font-size: 34px;
+    }
+
+    p {
+        text-align: center;
+        font-size: 22px;
+        color: purple;
+        line-height: 1.6;
+    }
+
+    /* NAVIGATION – SAME DRILL 😉 */
+    .nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        padding: 15px 0;
+        flex-wrap: nowrap;
+    }
+
+    .nav a {
+        text-decoration: none;
+        font-size: 16px;
+        color: #333;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: 0.3s;
+    }
+
+    .nav a:hover {
+        color: darkblue;
+        letter-spacing: 1px;
+    }
+
+    /* PROMO CARD */
+    .promo {
+        margin: 50px auto;
+        width: 85%;
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        animation: slideUp 1.2s ease;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+        from { transform: translateY(-40px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes slideUp {
+        from { transform: translateY(40px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Welcome to Ohana Mountain Resort!</h1>
+
+<!-- NAVIGATION -->
+<div class="nav">
+    <a href="index.html">HOME</a>
+    <a href="events.html">EVENTS</a>
+    <a href="contact.html">CONTACT US</a>
+    <a href="services.html">SERVICES</a>
+</div>
+
+<!-- CHRISTMAS PROMO SECTION -->
+<div class="promo">
+    <h2>🎄 Christmas Promos </h2>
+    <p>
+        This Christmas, we will have many promos you can choose from!
+    </p>
+    <p>
+        Our entrance fee is now lower than the original price —
+        <strong>from ₱80 to only ₱50!</strong>
+    </p>
+    <p>
+        Stay tuned and celebrate the holidays with us!
+    </p>
+</div>
+
+</div>
+
+</body>
+</html>

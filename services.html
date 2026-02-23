@@ -1,0 +1,188 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ohana Mountain Resort | Features</title>
+<meta name="description" content="Selling products and services at scenic mountain resort.">
+<meta name="keywords" content="Mountain Resort, Boljoon Cebu, nature, campsite, scenic views, Getaway, Relaxation, Outdoor adventure, Local travel, Rustic">
+
+<style>
+    body {
+        background-image: url("dinako.jpg");
+        background-size: cover;
+        background-attachment: fixed;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .container {
+        background: rgba(255,255,255,0.88);
+        margin: 20px;
+        border-radius: 15px;
+        padding-bottom: 30px;
+        animation: fadeIn 1s ease;
+    }
+
+    h1 {
+        text-align: center;
+        color: red;
+        font-size: 50px;
+        padding: 25px 10px;
+        animation: slideDown 1s ease;
+    }
+
+    /* NAVIGATION */
+    .nav {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        padding: 15px 0;
+        flex-wrap: nowrap;
+    }
+
+    .nav a {
+        text-decoration: none;
+        font-size: 16px;
+        color: #333;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: 0.3s;
+    }
+
+    .nav a:hover {
+        color: red;
+        letter-spacing: 1px;
+    }
+
+    /* FEATURE CARD */
+    .feature {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        width: 90%;
+        margin: 40px auto;
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        animation: slideUp 1.2s ease;
+    }
+
+    .feature img {
+        width: 100%;
+        max-width: 300px;
+        border-radius: 15px;
+        transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .feature img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    }
+
+    .feature-text {
+        flex: 1;
+        padding: 10px 20px;
+    }
+
+    .feature-text h2 {
+        color: black;
+        font-size: 28px;
+        margin-bottom: 10px;
+    }
+
+    .feature-text p {
+        font-size: 18px;
+        line-height: 1.6;
+        color: black;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeIn {
+        from {opacity:0;} to {opacity:1;}
+    }
+    @keyframes slideDown {
+        from {transform:translateY(-30px);opacity:0;} to {transform:translateY(0);opacity:1;}
+    }
+    @keyframes slideUp {
+        from {transform:translateY(30px);opacity:0;} to {transform:translateY(0);opacity:1;}
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:800px){
+        .feature {
+            flex-direction: column;
+            align-items: center;
+        }
+        .feature img {
+            max-width: 90%;
+        }
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Welcome to <br> Ohana Mountain Resort!</h1>
+
+<!-- NAVIGATION -->
+<div class="nav">
+    <a href="index.html">HOME</a>
+    <a href="events.html">EVENTS</a>
+    <a href="contact.html">CONTACT US</a>
+    <a href="services.html">SERVICES</a>
+</div>
+
+<!-- SWIMMING POOL FEATURE -->
+<div class="feature">
+    <img src="improvedpool.jpg" alt="Swimming Pool">
+    <img src="swim.jpg" alt="Swimming Pool Fun">
+    <div class="feature-text">
+        <h2>Ohana Features the Swimming Pool</h2>
+        <p>A swimming pool is a large water-filled structure used for fun, exercise, and relaxation. Made of strong materials like concrete or fiberglass to hold water safely.</p>
+        <p><strong>Benefits:</strong> Improves physical fitness, reduces stress, fun for hot weather.</p>
+        <p><strong>Advantages:</strong> Family bonding, property value, practice swimming skills.</p>
+    </div>
+</div>
+
+<!-- CAMPING SITE FEATURE -->
+<div class="feature">
+    <img src="marian.jpg" alt="Camping Site">
+    <img src="camping.jpg" alt="Camping Adventure">
+    <div class="feature-text">
+        <h2>Ohana Features the Camping Site</h2>
+        <p>A camping site is an outdoor area for tents, located in peaceful natural environments.</p>
+        <p><strong>Benefits:</strong> Unwind, encourages physical activity, builds teamwork.</p>
+        <p><strong>Advantages:</strong> Fresh air, low-cost adventure, develop survival skills.</p>
+    </div>
+</div>
+
+<!-- HEART-SHAPED VIEW DECK FEATURE -->
+<div class="feature">
+    <img src="heartdeck.jpg" alt="Heart-Shaped Deck">
+    <img src="harthart.jpg" alt="Heart-Shaped View">
+    <div class="feature-text">
+        <h2>Ohana Features the Heart-Shaped View Deck</h2>
+        <p>A platform shaped like a heart, placed high to enjoy wide scenery.</p>
+        <p><strong>Benefits:</strong> Relaxing, perfect photos, romantic spot.</p>
+        <p><strong>Advantages:</strong> Eye-catching, safe viewing, promotes tourism.</p>
+    </div>
+</div>
+
+<!-- SIGNATURE SWING FEATURE -->
+<div class="feature">
+    <img src="jv.jpg" alt="Signature Swing">
+    <img src="nthn.jpg" alt="Swing Fun">
+    <div class="feature-text">
+        <h2>Ohana Features the Signature Swing</h2>
+        <p>Swings allow movement back and forth. Great for kids and adults for fun and relaxation.</p>
+        <p><strong>Benefits:</strong> Improves balance, reduces stress, encourages outdoor play.</p>
+        <p><strong>Advantages:</strong> Easy to use, fun attraction, low maintenance.</p>
+    </div>
+</div>
+
+</div>
+</body>
+</html>
